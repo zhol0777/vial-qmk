@@ -18,11 +18,11 @@
         "mousekey": true,
         "nkro": true
     },
-    "indicators": {
-        "caps_lock": "B4",
-        "on_state": 0,
-        "scroll_lock": "B6"
-    },
+    // "indicators": {
+    //     "caps_lock": "B4",
+    //     "on_state": 0,
+    //     "scroll_lock": "B6"
+    // },
     "matrix_pins": {
         "cols": ["A10", "A9", "A8", "B15", "B14", "B13", "B12", "B11", "B10", "B2", "B1", "B0", "A6", "A5", "A15", "A1", "A0"],
         "rows": ["B7", "B9", "B8", "A7", "A4", "A3"]
